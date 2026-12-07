@@ -1,0 +1,33 @@
+Drive-cycle app update
+======================
+
+1. Vehicle preset switching is now explicit and deterministic.
+   Changing Vehicle type clears all vehicle-dependent widget state, reruns the app, and reloads:
+   - the assigned built-in drive cycle
+   - mass / mass sweep defaults
+   - common general vehicle input fields (Crr, Cd, frontal area, air density, grade, wheel radius) with that vehicle's preset values
+   - Diesel preset
+   - FCEV preset
+   - BEV preset
+   All displayed fields remain editable after loading.
+
+2. BEV long-cycle recharge behavior:
+   - when usable battery energy reaches the selected discharge-block SOC, the model instantaneously recharges to initial SOC
+   - charging time is not modeled
+   - true instantaneous discharge-power shortage remains infeasible
+
+3. BEV mileage preserves the original battery-side SOC-neutral definition:
+   total energy = all intermediate recharge energy + final battery energy required to restore initial SOC
+   mi/kWh = total cycle distance / total SOC-neutral energy
+   No additional plug-in/grid efficiency correction is applied. Existing eta_bat_ch still applies to regen/internal battery charging.
+
+4. Refuse default BEV therefore remains at the original ~0.243307 mi/kWh because it requires no intermediate recharge.
+
+
+FLAT GITHUB LAYOUT
+- Removed models/, data/, and tests/ folders.
+- diesel.py and electric.py now live beside app.py.
+- refuse.csv, bus.csv, drayage.csv, and longhaul.csv now live beside app.py.
+- verify_baseline.py now lives beside app.py.
+- Updated imports and file paths accordingly.
+- All application behavior and editable vehicle/powertrain presets are unchanged.

@@ -1,0 +1,13 @@
+vehicle,cycle,powertrain,mass_kg,nominal_settings,native_metric,native_value,MPDGe,feasible,unmet_kWh
+Refuse truck,Default NLR Neighborhood Refuse Truck cycle,Diesel,25000.0,440 hp; final drive 5.50; Allison 3000 Series close-ratio 6-speed,mpg,2.6312264134568077,2.6312264134568077,True,0.07050781154367174
+Refuse truck,Default NLR Neighborhood Refuse Truck cycle,FCEV,25000.0,130 kW fuel cell; 100 kWh battery,mi/kg H₂,4.879311166154948,5.56241472941664,True,1.734723475976807e-17
+Refuse truck,Default NLR Neighborhood Refuse Truck cycle,BEV,25000.0,300 kWh battery; 37.65 kWh/DGE,mi/kWh,0.2433071758389789,9.160515170337556,True,5.0306980803327406e-17
+Transit bus,Default Orange County Bus cycle,Diesel,17960.0,280 hp; final drive 5.00; Allison B400 close-ratio 6-speed,mpg,3.9308944106472246,3.9308944106472246,True,0.18258049938189863
+Transit bus,Default Orange County Bus cycle,FCEV,17960.0,130 kW fuel cell; 100 kWh battery,mi/kg H₂,7.0966871865469106,8.090223392663477,True,4.163336342344337e-17
+Transit bus,Default Orange County Bus cycle,BEV,17960.0,200 kWh battery; 37.65 kWh/DGE,mi/kWh,0.3465549857253699,13.047795212560176,True,2.3418766925686896e-17
+Drayage truck,Default Drayage cycle,Diesel,34000.0,605 hp; final drive 3.00; Eaton Fuller RTLO-20918B 18-speed,mpg,1.6280489840361707,1.6280489840361707,True,0.047402775733504716
+Drayage truck,Default Drayage cycle,FCEV,34000.0,130 kW fuel cell; 100 kWh battery,mi/kg H₂,,,False,0.049140318082399916
+Drayage truck,Default Drayage cycle,BEV,34000.0,314 kWh battery; 37.65 kWh/DGE,mi/kWh,0.291700869893137,10.982537751476608,True,4.414871246360974e-16
+Long-haul truck,Default Fleet DNA Long-Haul Maximum High Speed cycle,Diesel,34000.0,605 hp; final drive 3.50; Eaton Fuller RTLO-20918B 18-speed,mpg,5.936556848692038,5.936556848692038,True,25.442231847133442
+Long-haul truck,Default Fleet DNA Long-Haul Maximum High Speed cycle,FCEV,34000.0,320 kW fuel cell; 320 kWh battery,mi/kg H₂,,,False,8.752917501052083
+Long-haul truck,Default Fleet DNA Long-Haul Maximum High Speed cycle,BEV,34000.0,400 kWh battery; 37.65 kWh/DGE,mi/kWh,0.3642360529936406,13.713487395210567,True,7.94850296692573e-15
